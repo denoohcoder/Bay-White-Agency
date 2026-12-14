@@ -7,293 +7,412 @@
 <title>Bay White Hookup Agency | International Matchmaking</title>
 <style>
 :root{--navy:#071b55;--blue:#1644a0;--gold:#f4c542;--ink:#18223b;--muted:#68738b;--bg:#f4f6fb;--line:#e2e7f0;--white:#fff}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,Helvetica,sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+button,input,select,textarea{font:inherit}button{cursor:pointer}
 header{background:linear-gradient(110deg,#061544,#1644a0);color:#fff;padding:15px 5%;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
-.brand{font-size:clamp(18px,3vw,26px);font-weight:900}.brand span{color:var(--gold)}.subbrand{font-size:12px;color:#dce5ff;margin-top:4px}.nav{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
-.btn{border:0;border-radius:10px;padding:11px 15px;font-weight:700}.gold{background:var(--gold);color:#17213b}.outline{background:transparent;color:#fff;border:1px solid #ffffff80}.blue{background:var(--blue);color:#fff}.light{background:#edf1fa;color:var(--navy)}.danger{background:#ffe9e9;color:#9d2020}
-.hero{background:radial-gradient(circle at 80% 10%,#3159b9,transparent 36%),linear-gradient(120deg,#071b55,#123b91);color:white;padding:45px 5%}.hero-inner{max-width:1180px;margin:auto;display:grid;grid-template-columns:1.5fr .8fr;gap:25px;align-items:center}
+.brand{font-size:clamp(18px,3vw,26px);font-weight:900}.brand span{color:var(--gold)}.subbrand{font-size:12px;color:#dce5ff;margin-top:4px}
+.nav{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.btn{border:0;border-radius:10px;padding:11px 15px;font-weight:700}
+.gold{background:var(--gold);color:#17213b}.outline{background:transparent;color:#fff;border:1px solid #ffffff80}.blue{background:var(--blue);color:#fff}.light{background:#edf1fa;color:var(--navy)}
+.hero{background:radial-gradient(circle at 80% 10%,#3159b9,transparent 36%),linear-gradient(120deg,#071b55,#123b91);color:white;padding:45px 5%}
+.hero-inner{max-width:1180px;margin:auto;display:grid;grid-template-columns:1.5fr .8fr;gap:25px;align-items:center}
 .hero h1{font-size:clamp(30px,5vw,52px);line-height:1.08;margin:10px 0}.hero h1 span{color:var(--gold)}.hero p{color:#e3eaff;line-height:1.65;max-width:700px}
-.hero-card{padding:22px;border:1px solid #ffffff40;background:#ffffff12;border-radius:18px}.fee{font-size:35px;color:var(--gold);font-weight:900;margin:8px 0}.tag{display:inline-block;border:1px solid #ffffff50;background:#ffffff14;padding:7px 10px;border-radius:30px;font-size:12px;margin:3px}
-main{max-width:1200px;margin:30px auto;padding:0 18px}.section{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;margin:18px 0}.section h2{margin:0 0 8px;color:var(--navy)}.muted{color:var(--muted);line-height:1.5}.small{font-size:12px}.stats{display:flex;gap:10px;flex-wrap:wrap;margin:15px 0}.stat{background:#f7f9fd;border:1px solid var(--line);border-radius:12px;padding:11px 15px}.stat b{font-size:20px;color:var(--navy)}
-.toolbar{display:flex;gap:9px;flex-wrap:wrap;margin:16px 0}.toolbar input{flex:1;min-width:190px}input,select,textarea{width:100%;border:1px solid #d7deea;border-radius:10px;padding:12px;background:#fff;color:var(--ink)}.toolbar select{width:auto;min-width:145px}
-label{display:block;font-weight:700;font-size:13px;margin:12px 0 6px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}.form-grid .full{grid-column:1/-1}
-.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}.profile{border:1px solid var(--line);border-radius:15px;overflow:hidden;background:white}.photo{height:190px;background:linear-gradient(135deg,#e8edfa,#c9d6f2);display:grid;place-items:center;overflow:hidden;color:#23417f;font-size:55px;font-weight:900}.photo img{width:100%;height:100%;object-fit:cover}.profile-body{padding:13px}.profile h3{margin:0 0 5px;color:var(--navy);font-size:17px}.profile p{font-size:13px;color:var(--muted);line-height:1.4;margin:6px 0}.profile .btn{width:100%;margin-top:8px}
+.hero-card{padding:22px;border:1px solid #ffffff40;background:#ffffff12;border-radius:18px}.fee{font-size:35px;color:var(--gold);font-weight:900;margin:8px 0}
+.tag{display:inline-block;border:1px solid #ffffff50;background:#ffffff14;padding:7px 10px;border-radius:30px;font-size:12px;margin:3px}
+main{max-width:1200px;margin:30px auto;padding:0 18px}.section{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;margin:18px 0}
+.section h2{margin:0 0 8px;color:var(--navy)}.muted{color:var(--muted);line-height:1.5}.small{font-size:12px}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin:15px 0}.stat{background:#f7f9fd;border:1px solid var(--line);border-radius:12px;padding:11px 15px}.stat b{font-size:20px;color:var(--navy)}
+.toolbar{display:flex;gap:9px;flex-wrap:wrap;margin:16px 0}.toolbar input{flex:1;min-width:190px}input,select,textarea{width:100%;border:1px solid #d7deea;border-radius:10px;padding:12px;background:#fff;color:var(--ink)}
+.toolbar select{width:auto;min-width:145px}label{display:block;font-weight:700;font-size:13px;margin:12px 0 6px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}.form-grid .full{grid-column:1/-1}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}.profile{border:1px solid var(--line);border-radius:15px;overflow:hidden;background:white}
+.photo{height:190px;background:linear-gradient(135deg,#e8edfa,#c9d6f2);display:grid;place-items:center;overflow:hidden;color:#23417f;font-size:55px;font-weight:900}
+.photo img{width:100%;height:100%;object-fit:cover}.profile-body{padding:13px}.profile h3{margin:0 0 5px;color:var(--navy);font-size:17px}
+.profile p{font-size:13px;color:var(--muted);line-height:1.4;margin:6px 0}.profile .btn{width:100%;margin-top:8px}
 .empty{padding:30px;text-align:center;background:#f8faff;border:1px dashed #c9d4e8;border-radius:13px;color:var(--muted);grid-column:1/-1}
 .notice{padding:14px;background:#fff8e3;border:1px solid #efdc9b;border-radius:12px;line-height:1.55;margin:14px 0}
-.modal{display:none;position:fixed;inset:0;background:#07122ddd;z-index:10;align-items:center;justify-content:center;padding:15px}.modal.show{display:flex}.dialog{background:#fff;border-radius:17px;padding:22px;width:min(560px,100%);max-height:92vh;overflow:auto}.dialog h2{margin:0 0 8px;color:var(--navy)}.close{float:right;border:0;border-radius:50%;width:32px;height:32px;background:#edf1f8;font-size:20px}
-.dialog .btn{margin-top:12px}.dialog .wide{width:100%}.status{padding:11px;border-radius:10px;background:#eef4ff;color:#173b85;margin:10px 0;line-height:1.45}.hidden{display:none!important}
+.modal{display:none;position:fixed;inset:0;background:#07122ddd;z-index:10;align-items:center;justify-content:center;padding:15px}.modal.show{display:flex}
+.dialog{background:#fff;border-radius:17px;padding:22px;width:min(560px,100%);max-height:92vh;overflow:auto}.dialog h2{margin:0 0 8px;color:var(--navy)}
+.close{float:right;border:0;border-radius:50%;width:32px;height:32px;background:#edf1f8;font-size:20px}.dialog .btn{margin-top:12px}.dialog .wide{width:100%}
+.status{padding:11px;border-radius:10px;background:#eef4ff;color:#173b85;margin:10px 0;line-height:1.45}.hidden{display:none!important}
 footer{background:#061544;color:#dce5ff;text-align:center;padding:28px 5%;line-height:1.8;margin-top:40px}footer a{color:var(--gold)}
 @media(max-width:900px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.hero-inner{grid-template-columns:1fr}}
 @media(max-width:620px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.photo{height:145px}.hero{padding:34px 5%}.form-grid{grid-template-columns:1fr}.form-grid .full{grid-column:auto}}
 @media(max-width:390px){.grid{grid-template-columns:1fr}}
 </style>
-<!-- Supabase JS client. Add your own Supabase project URL and anon key in the CONFIG section below. -->
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 </head>
 <body>
 <header>
-  <div><div class="brand">BAY WHITE <span>HOOKUP AGENCY</span></div><div class="subbrand">Connecting hearts across borders</div></div>
-  <div class="nav">
-    <span id="userLabel" class="small hidden"></span>
-    <button class="btn outline" id="signInOpen">Sign in</button>
-    <button class="btn gold" id="signUpOpen">Create account</button>
-    <button class="btn outline hidden" id="profileOpen">My profile</button>
-    <button class="btn outline hidden" id="signOut">Sign out</button>
-  </div>
+<div><div class="brand">BAY WHITE <span>HOOKUP AGENCY</span></div><div class="subbrand">Connecting hearts across borders</div></div>
+<div class="nav">
+<span id="userLabel" class="small hidden"></span>
+<button class="btn outline" id="signInOpen">Sign in</button>
+<button class="btn gold" id="signUpOpen">Create account</button>
+<button class="btn outline hidden" id="profileOpen">My profile</button>
+<button class="btn outline hidden" id="signOut">Sign out</button>
+</div>
 </header>
 <section class="hero"><div class="hero-inner">
-  <div><span class="tag">ALL COUNTRIES WELCOME</span><span class="tag">RELATIONSHIPS</span><span class="tag">MARRIAGE</span>
-    <h1>Meet someone special <span>anywhere in the world.</span></h1>
-    <p>Join an international community for meaningful relationships and marriage. Members can create a profile, upload their own photograph and discover people from countries around the world.</p>
-    <button class="btn gold" id="heroJoin">Join Bay White</button>
-  </div>
-  <div class="hero-card"><div>Connection service fee</div><div class="fee">US$130</div>
-    <div>Request payment instructions from our support team on WhatsApp before making payment.</div>
-    <p><span class="tag">WhatsApp: +254 758 710 210</span></p>
-  </div>
+<div><span class="tag">ALL COUNTRIES WELCOME</span><span class="tag">RELATIONSHIPS</span><span class="tag">MARRIAGE</span>
+<h1>Meet someone special <span>anywhere in the world.</span></h1>
+<p>Join an international community for meaningful relationships and marriage. Members can create a profile, upload their own photograph and discover people from countries around the world.</p>
+<button class="btn gold" id="heroJoin">Join Bay White</button></div>
+<div class="hero-card"><div>Connection service fee</div><div class="fee">US$130</div>
+<div>Request payment instructions from our support team on WhatsApp before making payment.</div><p><span class="tag">WhatsApp: +254 758 710 210</span></p></div>
 </div></section>
 <main>
-  <section class="section">
-    <h2>International member directory</h2>
-    <p class="muted">Browse member-submitted profiles after signing in. People from every country are welcome.</p>
-    <div class="stats">
-      <div class="stat"><b>66</b><br><span class="small">Men's initial target</span></div>
-      <div class="stat"><b>44</b><br><span class="small">Women's initial target</span></div>
-      <div class="stat"><b>Worldwide</b><br><span class="small">No country restrictions</span></div>
-    </div>
-    <div id="directoryLocked" class="notice">Please create an account or sign in to view member profiles. Profiles appear here when members register and submit their own photographs.</div>
-    <div id="directoryArea" class="hidden">
-      <div class="toolbar">
-        <input id="searchInput" placeholder="Search name, country or interests">
-        <select id="genderFilter"><option value="">All genders</option><option>Man</option><option>Woman</option><option>Non-binary</option></select>
-        <input id="countryFilter" placeholder="Filter by any country">
-      </div>
-      <div id="profiles" class="grid"><div class="empty">Loading member profiles…</div></div>
-    </div>
-  </section>
-
-  <section class="section">
-    <h2>Become a member</h2>
-    <p class="muted">Registration uses a six-digit email verification code. After verifying your email, complete your contact details and profile.</p>
-    <button class="btn blue" id="createAccountBottom">Create your account</button>
-  </section>
-  <div class="notice"><b>Payment transparency:</b> The US$130 is a connection-service fee. It does not guarantee a relationship, marriage, visa or a particular outcome. Ask for written service terms, payment recipient details and refund policy before paying. Do not send money until you have independently verified the recipient.</div>
+<section class="section"><h2>International member directory</h2>
+<p class="muted">Browse member-submitted profiles after signing in. People from every country are welcome.</p>
+<div class="stats"><div class="stat"><b>66</b><br><span class="small">Men's initial target</span></div><div class="stat"><b>44</b><br><span class="small">Women's initial target</span></div><div class="stat"><b>Worldwide</b><br><span class="small">No country restrictions</span></div></div>
+<div id="directoryLocked" class="notice">Please create an account or sign in to view member profiles.</div>
+<div id="directoryArea" class="hidden"><div class="toolbar">
+<input id="searchInput" placeholder="Search name, country or interests">
+<select id="genderFilter"><option value="">All genders</option><option>Man</option><option>Woman</option><option>Non-binary</option></select>
+<input id="countryFilter" placeholder="Filter by any country"></div>
+<div id="profiles" class="grid"><div class="empty">Loading member profiles…</div></div></div>
+</section>
+<section class="section"><h2>Become a member</h2><p class="muted">Register with your email and password, then verify your email using the link we send you.</p><button class="btn blue" id="createAccountBottom">Create your account</button></section>
+<div class="notice"><b>Payment transparency:</b> The US$130 is a connection-service fee. It does not guarantee a relationship, marriage, visa or a particular outcome. Ask for written service terms, payment recipient details and refund policy before paying. Do not send money until you have independently verified the recipient.</div>
 </main>
-<footer><b>Bay White Hookup Agency</b><br>Global connections • Relationships • Marriage<br>
-WhatsApp support: <a href="https://wa.me/254758710210" target="_blank" rel="noopener">+254 758 710 210</a><br>
+<footer><b>Bay White Hookup Agency</b><br>Global connections • Relationships • Marriage<br>WhatsApp support:
+<a href="https://wa.me/254758710210" target="_blank" rel="noopener">+254 758 710 210</a><br>
 Any certificate issued by the agency is an agency-issued connection/participation certificate, not a government marriage certificate or proof of legal marital status.</footer>
 
-<!-- Authentication and email OTP -->
 <div class="modal" id="authModal"><div class="dialog">
-  <button class="close" data-close="authModal">×</button>
-  <h2 id="authHeading">Create your account</h2><p class="muted" id="authIntro">Enter your email and we'll send a six-digit verification code.</p>
-  <div id="authStatus" class="status hidden"></div>
-  <div id="emailStep">
-    <label>Email address</label><input type="email" id="authEmail" placeholder="you@example.com" autocomplete="email">
-    <button class="btn blue wide" id="sendOtp">Send 6-digit OTP</button>
-  </div>
-  <div id="otpStep" class="hidden">
-    <label>Six-digit code sent to your email</label><input id="otpCode" inputmode="numeric" maxlength="6" placeholder="123456" autocomplete="one-time-code">
-    <button class="btn blue wide" id="verifyOtp">Verify email</button>
-    <button class="btn light wide" id="resendOtp">Resend code</button>
-  </div>
-  <div id="detailsStep" class="hidden">
-    <div class="form-grid">
-      <div class="full"><label>Full name</label><input id="regName" placeholder="Your full name"></div>
-      <div><label>Phone number (include country code)</label><input id="regPhone" type="tel" placeholder="+254 7xx xxx xxx"></div>
-      <div><label>Country of residence</label><input id="regCountry" list="countryOptions" placeholder="Type any country"></div>
-      <div><label>Password (minimum 8 characters)</label><input id="regPassword" type="password" minlength="8" autocomplete="new-password"></div>
-      <div><label>Gender</label><select id="regGender"><option value="">Choose</option><option>Man</option><option>Woman</option><option>Non-binary</option></select></div>
-      <div><label>Age (18+)</label><input id="regAge" type="number" min="18" max="100" placeholder="Age"></div>
-      <div><label>Interested in</label><select id="regLooking"><option value="Long-term relationship">Long-term relationship</option><option value="Marriage">Marriage</option><option value="Friendship first">Friendship first</option><option value="Open to possibilities">Open to possibilities</option></select></div>
-      <div class="full"><label>Short introduction</label><textarea id="regBio" rows="3" maxlength="500" placeholder="Tell other members a little about yourself"></textarea></div>
-      <div class="full"><label>Profile photograph (your own photo)</label><input id="regPhoto" type="file" accept="image/jpeg,image/png,image/webp"></div>
-    </div>
-    <p class="small muted">Only upload a photograph of yourself, or an image you have permission to use. Your profile is visible to signed-in members.</p>
-    <button class="btn gold wide" id="finishRegistration">Create member profile</button>
-  </div>
-  <div id="passwordStep" class="hidden">
-    <label>Email address</label><input type="email" id="loginEmail" placeholder="you@example.com" autocomplete="email">
-    <label>Password</label><input id="loginPassword" type="password" autocomplete="current-password">
-    <button class="btn blue wide" id="passwordSignIn">Sign in</button>
-    <button class="btn light wide" id="loginOtpInstead">Sign in with email code instead</button>
-  </div>
-  <p class="small muted" id="authModeNote">Already have an account? <a href="#" id="switchToLogin">Sign in</a></p>
+<button class="close" data-close="authModal">×</button><h2 id="authHeading">Create your account</h2>
+<p class="muted" id="authIntro">Enter your details to register.</p><div id="authStatus" class="status hidden"></div>
+<div id="registerStep">
+<div class="form-grid">
+<div class="full"><label>Email address</label><input type="email" id="regEmail" autocomplete="email" placeholder="you@example.com"></div>
+<div class="full"><label>Password (minimum 8 characters)</label><input type="password" id="regPassword" minlength="8" autocomplete="new-password"></div>
+<div class="full"><label>Confirm password</label><input type="password" id="regPassword2" minlength="8" autocomplete="new-password"></div>
+<div class="full"><label>Full name</label><input id="regName" placeholder="Your full name"></div>
+<div><label>Phone number (include country code)</label><input id="regPhone" type="tel" placeholder="+254 7xx xxx xxx"></div>
+<div><label>Country of residence</label><input id="regCountry" list="countryOptions" placeholder="Type any country"></div>
+<div><label>Gender</label><select id="regGender"><option value="">Choose</option><option>Man</option><option>Woman</option><option>Non-binary</option></select></div>
+<div><label>Age (18+)</label><input id="regAge" type="number" min="18" max="100" placeholder="Age"></div>
+<div><label>Interested in</label><select id="regLooking"><option>Long-term relationship</option><option>Marriage</option><option>Friendship first</option><option>Open to possibilities</option></select></div>
+<div class="full"><label>Short introduction</label><textarea id="regBio" rows="3" maxlength="500" placeholder="Tell other members a little about yourself"></textarea></div>
+<div class="full"><label>Profile photograph (your own photo)</label><input id="regPhoto" type="file" accept="image/jpeg,image/png,image/webp"></div>
+</div>
+<p class="small muted">Only upload a photograph of yourself, or an image you have permission to use. Members must be 18 or older.</p>
+<button class="btn gold wide" id="registerButton">Create account and send verification email</button>
+</div>
+<div id="verifyStep" class="hidden">
+<p>We sent a verification link to <b id="verifyEmailLabel"></b>. Open that email and click the link. Then return here and tap the button below.</p>
+<button class="btn blue wide" id="checkVerified">I have verified my email</button>
+<button class="btn light wide" id="resendVerification">Resend verification email</button>
+</div>
+<div id="loginStep" class="hidden">
+<label>Email address</label><input type="email" id="loginEmail" autocomplete="email" placeholder="you@example.com">
+<label>Password</label><input type="password" id="loginPassword" autocomplete="current-password">
+<button class="btn blue wide" id="passwordSignIn">Sign in</button>
+<button class="btn light wide" id="forgotPassword">Forgot password?</button>
+</div>
+<p class="small muted" id="authModeNote">Already have an account? <a href="#" id="switchToLogin">Sign in</a></p>
 </div></div>
 
-<!-- Profile editor -->
 <div class="modal" id="editModal"><div class="dialog">
-  <button class="close" data-close="editModal">×</button><h2>My member profile</h2>
-  <div class="form-grid">
-    <div class="full"><label>Full name</label><input id="editName"></div>
-    <div><label>Phone number</label><input id="editPhone" type="tel"></div>
-    <div><label>Country (any country)</label><input id="editCountry" list="countryOptions"></div>
-    <div><label>Gender</label><select id="editGender"><option>Man</option><option>Woman</option><option>Non-binary</option></select></div>
-    <div><label>Age (18+)</label><input id="editAge" type="number" min="18" max="100"></div>
-    <div><label>Relationship preference</label><select id="editLooking"><option>Long-term relationship</option><option>Marriage</option><option>Friendship first</option><option>Open to possibilities</option></select></div>
-    <div class="full"><label>About me</label><textarea id="editBio" rows="3" maxlength="500"></textarea></div>
-    <div class="full"><label>Update profile photograph</label><input id="editPhoto" type="file" accept="image/jpeg,image/png,image/webp"></div>
-  </div>
-  <button class="btn gold wide" id="saveProfile">Save profile</button>
+<button class="close" data-close="editModal">×</button><h2>My member profile</h2>
+<div class="form-grid">
+<div class="full"><label>Full name</label><input id="editName"></div>
+<div><label>Phone number</label><input id="editPhone" type="tel"></div>
+<div><label>Country (any country)</label><input id="editCountry" list="countryOptions"></div>
+<div><label>Gender</label><select id="editGender"><option>Man</option><option>Woman</option><option>Non-binary</option></select></div>
+<div><label>Age (18+)</label><input id="editAge" type="number" min="18" max="100"></div>
+<div><label>Relationship preference</label><select id="editLooking"><option>Long-term relationship</option><option>Marriage</option><option>Friendship first</option><option>Open to possibilities</option></select></div>
+<div class="full"><label>About me</label><textarea id="editBio" rows="3" maxlength="500"></textarea></div>
+<div class="full"><label>Update profile photograph</label><input id="editPhoto" type="file" accept="image/jpeg,image/png,image/webp"></div>
+</div><button class="btn gold wide" id="saveProfile">Save profile</button>
 </div></div>
-
-<div class="modal" id="memberModal"><div class="dialog">
-  <button class="close" data-close="memberModal">×</button><div id="memberDetails"></div>
-</div></div>
-<datalist id="countryOptions">
-<option>United States</option><option>Germany</option><option>United Kingdom</option><option>Canada</option><option>Australia</option><option>Kenya</option><option>Zimbabwe</option><option>South Africa</option><option>Nigeria</option><option>Ghana</option><option>Uganda</option><option>Tanzania</option><option>Zambia</option><option>France</option><option>Italy</option><option>Spain</option><option>Netherlands</option><option>Ireland</option><option>Sweden</option><option>Norway</option><option>Switzerland</option><option>India</option><option>Pakistan</option><option>Japan</option><option>China</option><option>Brazil</option><option>Mexico</option><option>New Zealand</option>
-</datalist>
+<div class="modal" id="memberModal"><div class="dialog"><button class="close" data-close="memberModal">×</button><div id="memberDetails"></div></div></div>
+<datalist id="countryOptions"><option>United States</option><option>Germany</option><option>United Kingdom</option><option>Canada</option><option>Australia</option><option>Kenya</option><option>Zimbabwe</option><option>South Africa</option><option>Nigeria</option><option>Ghana</option><option>Uganda</option><option>Tanzania</option><option>Zambia</option><option>France</option><option>Italy</option><option>Spain</option><option>Netherlands</option><option>Ireland</option><option>Sweden</option><option>Norway</option><option>Switzerland</option><option>India</option><option>Pakistan</option><option>Japan</option><option>China</option><option>Brazil</option><option>Mexico</option><option>New Zealand</option></datalist>
 
 <script>
-/* ===================== CONFIGURATION =====================
-   Create a Supabase project, then paste its Project URL and anon/public key.
-   Never put a service_role key in this public HTML file.
-*/
+/* Firebase Authentication + existing Supabase database/storage.
+   IMPORTANT: Firebase users must have the custom claim { role: "authenticated" }
+   configured securely on the Firebase Admin/server side for Supabase third-party auth. */
+const firebaseConfig = {
+  apiKey: "AIzaSyBbhqpa5BG4fQKAD0yitwQAQbcxAS3TkCA",
+  authDomain: "bay-white-hookup-agency.firebaseapp.com",
+  projectId: "bay-white-hookup-agency",
+  storageBucket: "bay-white-hookup-agency.firebasestorage.app",
+  messagingSenderId: "200512858191",
+  appId: "1:200512858191:web:31efe980f930b59182e23a",
+  measurementId: "G-YEVCCJ3QTH"
+};
 const SUPABASE_URL = "https://kkzezctvbrswckruikdg.supabase.co";
 const SUPABASE_ANON_KEY = "sb_publishable_H1Iofeku0gvbXL0CYY7wYQ_dmIpnUkU";
 const SUPPORT_WHATSAPP = "254758710210";
-const supabaseReady = window.supabase && SUPABASE_URL.startsWith("https://") && !SUPABASE_URL.includes("YOUR_") && !SUPABASE_ANON_KEY.includes("YOUR_");
-const db = supabaseReady ? window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY) : null;
 
-let currentUser = null, authFlow = "signup", verifiedEmail = "";
 const $ = id => document.getElementById(id);
+const app = firebase.apps.length ? firebase.app() : firebase.initializeApp(firebaseConfig);
+const auth = firebase.auth();
+auth.languageCode = "en";
+const db = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY, {
+  accessToken: async () => {
+    const user = auth.currentUser;
+    return user ? await user.getIdToken() : null;
+  }
+});
+
+let currentUser = null;
+let myProfile = null;
+let pendingProfile = null;
+let allProfiles = [];
+
 function show(id){$(id).classList.add("show")}
 function hide(id){$(id).classList.remove("show")}
-function status(message,isError=false){$("authStatus").textContent=message;$("authStatus").classList.remove("hidden");$("authStatus").style.background=isError?"#fff0f0":"#eef4ff";$("authStatus").style.color=isError?"#9d2020":"#173b85"}
-function showAuthStep(step){
-  ["emailStep","otpStep","detailsStep","passwordStep"].forEach(id=>$(id).classList.toggle("hidden",id!==step));
+function setStatus(message,isError=false){
+  $("authStatus").textContent=message;
+  $("authStatus").classList.remove("hidden");
+  $("authStatus").style.background=isError?"#fff0f0":"#eef4ff";
+  $("authStatus").style.color=isError?"#9d2020":"#173b85";
 }
+function clearStatus(){$("authStatus").classList.add("hidden")}
+function authStep(step){["registerStep","verifyStep","loginStep"].forEach(id=>$(id).classList.toggle("hidden",id!==step))}
 function openAuth(mode){
-  authFlow=mode; $("authHeading").textContent=mode==="signup"?"Create your account":"Sign in";
-  $("authIntro").textContent=mode==="signup"?"Enter your email and we'll send a six-digit verification code.":"Sign in with your registered email and password, or request a one-time email code.";
+  clearStatus();
+  $("authHeading").textContent=mode==="signup"?"Create your account":"Sign in";
+  $("authIntro").textContent=mode==="signup"?"Create your member account and verify your email.":"Sign in using your registered email and password.";
   $("authModeNote").innerHTML=mode==="signup"?'Already have an account? <a href="#" id="switchToLogin">Sign in</a>':'New to Bay White? <a href="#" id="switchToSignup">Create an account</a>';
-  $("authModeNote").querySelector("a").onclick=e=>{e.preventDefault();openAuth(mode==="signup"?"signin":"signup")};
-  $("authStatus").classList.add("hidden");showAuthStep(mode==="signup"?"emailStep":"passwordStep");show("authModal");
+  const link=$("authModeNote").querySelector("a");
+  link.onclick=e=>{e.preventDefault();openAuth(mode==="signup"?"signin":"signup")};
+  authStep(mode==="signup"?"registerStep":"loginStep");
+  show("authModal");
 }
 document.querySelectorAll("[data-close]").forEach(b=>b.onclick=()=>hide(b.dataset.close));
 document.querySelectorAll(".modal").forEach(m=>m.addEventListener("click",e=>{if(e.target===m)hide(m.id)}));
 ["signUpOpen","heroJoin","createAccountBottom"].forEach(id=>$(id).onclick=()=>openAuth("signup"));
 $("signInOpen").onclick=()=>openAuth("signin");
-$("signOut").onclick=async()=>{if(db)await db.auth.signOut();currentUser=null;updateUI();};
-$("sendOtp").onclick=async()=>{
-  if(!db){status("Website setup is incomplete. Add your Supabase project URL and anon key in the CONFIG section, then configure the database and email provider.",true);return}
-  const email=$("authEmail").value.trim().toLowerCase();if(!email){status("Enter your email address.",true);return}
-  const {error}=await db.auth.signInWithOtp({email,options:{shouldCreateUser:authFlow==="signup"}});
-  if(error){status(error.message,true);return}
-  verifiedEmail=email;showAuthStep("otpStep");status("A six-digit verification code has been sent. Check your inbox and spam folder.");
-};
-$("resendOtp").onclick=()=>$("sendOtp").click();
-$("verifyOtp").onclick=async()=>{
-  if(!db)return;const token=$("otpCode").value.trim();
-  if(!/^\d{6}$/.test(token)){status("Enter the six-digit code.",true);return}
-  const {data,error}=await db.auth.verifyOtp({email:verifiedEmail,token,type:"email"});
-  if(error){status(error.message,true);return}
-  currentUser=data.user;
-  if(authFlow==="signup"){showAuthStep("detailsStep");status("Email verified. Complete your member details below.");}
-  else{hide("authModal");await loadMyProfile();updateUI();}
-};
-$("finishRegistration").onclick=async()=>{
-  if(!db||!currentUser)return;
-  const name=$("regName").value.trim(),phone=$("regPhone").value.trim(),country=$("regCountry").value.trim();
-  const gender=$("regGender").value,age=Number($("regAge").value),password=$("regPassword").value;
-  if(!name||!phone||!country||!gender||age<18||age>100||password.length<8){status("Complete all required fields. Members must be at least 18 and passwords must have 8+ characters.",true);return}
-  const file=$("regPhoto").files[0];if(!file){status("Please upload your profile photograph.",true);return}
-  if(!["image/jpeg","image/png","image/webp"].includes(file.type)||file.size>5*1024*1024){status("Use a JPG, PNG or WEBP image under 5 MB.",true);return}
-  status("Creating your profile…");
-  const {error:pwError}=await db.auth.updateUser({password});
-  if(pwError){status(pwError.message,true);return}
-  const photoUrl=await uploadPhoto(file,currentUser.id);
-  if(!photoUrl)return;
-  const payload={id:currentUser.id,email:verifiedEmail,full_name:name,phone,country,gender,age,looking_for:$("regLooking").value,bio:$("regBio").value.trim(),photo_url:photoUrl};
-  const {error}=await db.from("profiles").upsert(payload);
-  if(error){status(error.message,true);return}
-  hide("authModal");await loadMyProfile();updateUI();await loadProfiles();
-};
+
+function friendlyError(error){
+  const code=error?.code||"";
+  const map={
+    "auth/email-already-in-use":"This email already has an account. Please sign in.",
+    "auth/invalid-email":"Please enter a valid email address.",
+    "auth/weak-password":"Choose a stronger password (at least 8 characters).",
+    "auth/invalid-credential":"Incorrect email or password.",
+    "auth/user-not-found":"No account was found for this email.",
+    "auth/wrong-password":"Incorrect email or password.",
+    "auth/too-many-requests":"Too many attempts. Please wait and try again.",
+    "auth/operation-not-allowed":"Enable Email/Password in Firebase Authentication settings.",
+    "auth/network-request-failed":"Network error. Check your internet connection."
+  };
+  return map[code]||error?.message||"Something went wrong. Please try again.";
+}
+function validatePhoto(file){
+  return !file || (["image/jpeg","image/png","image/webp"].includes(file.type)&&file.size<=5*1024*1024);
+}
 async function uploadPhoto(file,userId){
-  const ext=file.name.split(".").pop().toLowerCase().replace(/[^a-z0-9]/g,"")||"jpg";
-  const path=`${userId}/${Date.now()}.${ext}`;
+  const ext=(file.name.split(".").pop()||"jpg").toLowerCase().replace(/[^a-z0-9]/g,"")||"jpg";
+  const path=`firebase/${userId}/${Date.now()}.${ext}`;
   const {error}=await db.storage.from("member-photos").upload(path,file,{upsert:true,contentType:file.type});
-  if(error){status("Photo upload failed: "+error.message,true);return null}
-  const {data}=db.storage.from("member-photos").getPublicUrl(path);return data.publicUrl;
+  if(error)throw error;
+  const {data}=db.storage.from("member-photos").getPublicUrl(path);
+  return data.publicUrl;
+}
+function profilePayloadFromForm(){
+  return {
+    full_name:$("regName").value.trim(),
+    phone:$("regPhone").value.trim(),
+    country:$("regCountry").value.trim(),
+    gender:$("regGender").value,
+    age:Number($("regAge").value),
+    looking_for:$("regLooking").value,
+    bio:$("regBio").value.trim()
+  };
+}
+function validProfile(p){
+  return !!(p.full_name&&p.phone&&p.country&&p.gender&&p.age>=18&&p.age<=100);
+}
+$("registerButton").onclick=async()=>{
+  const email=$("regEmail").value.trim().toLowerCase();
+  const password=$("regPassword").value;
+  const password2=$("regPassword2").value;
+  const profile=profilePayloadFromForm();
+  const photo=$("regPhoto").files[0];
+  if(!email||!password||password.length<8||password!==password2||!validProfile(profile)){
+    setStatus("Complete all required fields, use matching passwords of at least 8 characters, and confirm you are 18 or older.",true);return;
+  }
+  if(!photo){setStatus("Please upload your profile photograph.",true);return}
+  if(!validatePhoto(photo)){setStatus("Use a JPG, PNG or WEBP image under 5 MB.",true);return}
+  const button=$("registerButton");button.disabled=true;button.textContent="Creating account...";
+  try{
+    const credential=await auth.createUserWithEmailAndPassword(email,password);
+    pendingProfile={...profile,email,photo};
+    await credential.user.sendEmailVerification({
+      url:window.location.origin+window.location.pathname,
+      handleCodeInApp:false
+    });
+    $("verifyEmailLabel").textContent=email;
+    authStep("verifyStep");
+    setStatus("Account created. Check your inbox and spam folder, click the verification link, then return here.");
+  }catch(error){setStatus(friendlyError(error),true)}
+  finally{button.disabled=false;button.textContent="Create account and send verification email"}
+};
+$("checkVerified").onclick=async()=>{
+  const user=auth.currentUser;
+  if(!user){setStatus("Please sign in with the email and password you just registered.",true);return}
+  try{
+    await user.reload();
+    const refreshed=auth.currentUser;
+    if(!refreshed.emailVerified){setStatus("Your email is not verified yet. Open the verification link in your email first.",true);return}
+    if(!pendingProfile){
+      setStatus("Your email is verified. Please sign in to continue creating or accessing your profile.");
+      return;
+    }
+    await saveNewProfile(refreshed,pendingProfile);
+  }catch(error){setStatus("Verification check failed: "+friendlyError(error),true)}
+};
+$("resendVerification").onclick=async()=>{
+  const user=auth.currentUser;
+  if(!user){setStatus("Please sign in first, then request another verification email.",true);return}
+  try{await user.sendEmailVerification();setStatus("A new verification email has been sent.")}
+  catch(error){setStatus(friendlyError(error),true)}
+};
+async function saveNewProfile(user,profile){
+  const button=$("checkVerified");button.disabled=true;button.textContent="Saving profile...";
+  try{
+    const photoUrl=await uploadPhoto(profile.photo,user.uid);
+    const payload={firebase_uid:user.uid,email:user.email,...profile,photo_url:photoUrl};
+    delete payload.photo;
+    const {error}=await db.from("profiles").upsert(payload,{onConflict:"firebase_uid"});
+    if(error)throw error;
+    pendingProfile=null;
+    myProfile=payload;
+    hide("authModal");
+    updateUI();
+    await loadProfiles();
+  }catch(error){
+    setStatus("Your email is verified, but saving your profile failed: "+error.message+
+      ". Check the required Supabase database column and Firebase access settings.");
+  }finally{button.disabled=false;button.textContent="I have verified my email"}
 }
 $("passwordSignIn").onclick=async()=>{
-  if(!db){status("Website setup is incomplete. Add Supabase configuration first.",true);return}
   const email=$("loginEmail").value.trim().toLowerCase(),password=$("loginPassword").value;
-  const {data,error}=await db.auth.signInWithPassword({email,password});
-  if(error){status(error.message,true);return}
-  currentUser=data.user;hide("authModal");await loadMyProfile();updateUI();await loadProfiles();
+  if(!email||!password){setStatus("Enter your email and password.",true);return}
+  const button=$("passwordSignIn");button.disabled=true;
+  try{
+    const cred=await auth.signInWithEmailAndPassword(email,password);
+    await cred.user.reload();
+    if(!cred.user.emailVerified){
+      await auth.signOut();
+      $("regEmail").value=email;
+      setStatus("Please verify your email before signing in. Check your inbox for the verification link.",true);return;
+    }
+    hide("authModal");
+    currentUser=cred.user;
+    await loadMyProfile();
+    updateUI();
+    await loadProfiles();
+  }catch(error){setStatus(friendlyError(error),true)}
+  finally{button.disabled=false}
 };
-$("loginOtpInstead").onclick=()=>{authFlow="signin";showAuthStep("emailStep");$("authIntro").textContent="Enter your registered email to receive a six-digit sign-in code.";$("sendOtp").textContent="Send sign-in code"};
+$("forgotPassword").onclick=async()=>{
+  const email=$("loginEmail").value.trim().toLowerCase();
+  if(!email){setStatus("Enter your email address first.",true);return}
+  try{await auth.sendPasswordResetEmail(email);setStatus("If an account exists for that address, a password-reset email has been sent.")}
+  catch(error){setStatus(friendlyError(error),true)}
+};
+$("signOut").onclick=async()=>{await auth.signOut();currentUser=null;myProfile=null;updateUI()};
 async function loadMyProfile(){
-  if(!db||!currentUser)return;
-  const {data}=await db.from("profiles").select("*").eq("id",currentUser.id).maybeSingle();
-  window.myBayProfile=data||null;
+  if(!currentUser)return;
+  const {data,error}=await db.from("profiles").select("*").eq("firebase_uid",currentUser.uid).maybeSingle();
+  if(error)throw error;
+  myProfile=data||null;
 }
 function updateUI(){
-  const logged=!!currentUser;
-  $("userLabel").textContent=logged?(window.myBayProfile?.full_name||currentUser.email):"";
+  const logged=!!currentUser&&currentUser.emailVerified;
+  $("userLabel").textContent=logged?(myProfile?.full_name||currentUser.email):"";
   $("userLabel").classList.toggle("hidden",!logged);
-  $("signInOpen").classList.toggle("hidden",logged);$("signUpOpen").classList.toggle("hidden",logged);
-  $("signOut").classList.toggle("hidden",!logged);$("profileOpen").classList.toggle("hidden",!logged);
-  $("directoryLocked").classList.toggle("hidden",logged);$("directoryArea").classList.toggle("hidden",!logged);
-  if(logged)loadProfiles();
+  $("signInOpen").classList.toggle("hidden",logged);
+  $("signUpOpen").classList.toggle("hidden",logged);
+  $("signOut").classList.toggle("hidden",!logged);
+  $("profileOpen").classList.toggle("hidden",!logged);
+  $("directoryLocked").classList.toggle("hidden",logged);
+  $("directoryArea").classList.toggle("hidden",!logged);
+  if(logged&&!myProfile){$("profiles").innerHTML='<div class="empty">Your email is verified, but your member profile has not been created yet. Contact support or complete registration.</div>'}
 }
-$("profileOpen").onclick=async()=>{
-  if(!window.myBayProfile){alert("Complete your member profile first. Contact support if you need help.");return}
-  const p=window.myBayProfile;
+$("profileOpen").onclick=()=>{
+  if(!myProfile){alert("No member profile was found for this account.");return}
+  const p=myProfile;
   $("editName").value=p.full_name||"";$("editPhone").value=p.phone||"";$("editCountry").value=p.country||"";
-  $("editGender").value=p.gender||"Man";$("editAge").value=p.age||18;$("editLooking").value=p.looking_for||"Long-term relationship";$("editBio").value=p.bio||"";
+  $("editGender").value=p.gender||"Man";$("editAge").value=p.age||18;
+  $("editLooking").value=p.looking_for||"Long-term relationship";$("editBio").value=p.bio||"";
   show("editModal");
 };
 $("saveProfile").onclick=async()=>{
-  const p=window.myBayProfile;if(!p)return;
-  const name=$("editName").value.trim(),phone=$("editPhone").value.trim(),country=$("editCountry").value.trim(),age=Number($("editAge").value);
-  if(!name||!phone||!country||age<18){alert("Please complete your details. Members must be 18 or older.");return}
-  let photo=p.photo_url;const file=$("editPhoto").files[0];if(file){const uploaded=await uploadPhoto(file,currentUser.id);if(!uploaded)return;photo=uploaded}
-  const changes={full_name:name,phone,country,gender:$("editGender").value,age,looking_for:$("editLooking").value,bio:$("editBio").value.trim(),photo_url:photo};
-  const {error}=await db.from("profiles").update(changes).eq("id",currentUser.id);
-  if(error){alert(error.message);return}
-  window.myBayProfile={...p,...changes};hide("editModal");updateUI();loadProfiles();
+  if(!currentUser||!myProfile)return;
+  const changes={full_name:$("editName").value.trim(),phone:$("editPhone").value.trim(),country:$("editCountry").value.trim(),
+    gender:$("editGender").value,age:Number($("editAge").value),looking_for:$("editLooking").value,bio:$("editBio").value.trim()};
+  if(!validProfile(changes)){alert("Complete your details. Members must be 18 or older.");return}
+  const button=$("saveProfile");button.disabled=true;
+  try{
+    const file=$("editPhoto").files[0];
+    if(file){if(!validatePhoto(file))throw new Error("Use a JPG, PNG or WEBP image under 5 MB.");changes.photo_url=await uploadPhoto(file,currentUser.uid)}
+    const {error}=await db.from("profiles").update(changes).eq("firebase_uid",currentUser.uid);
+    if(error)throw error;
+    myProfile={...myProfile,...changes};hide("editModal");updateUI();await loadProfiles();
+  }catch(error){alert("Could not save profile: "+error.message)}
+  finally{button.disabled=false}
 };
-let allProfiles=[];
+function escapeHtml(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 async function loadProfiles(){
-  if(!db||!currentUser)return;
+  if(!currentUser||!currentUser.emailVerified)return;
   $("profiles").innerHTML='<div class="empty">Loading member profiles…</div>';
-  const {data,error}=await db.from("profiles").select("id,full_name,country,gender,age,looking_for,bio,photo_url").order("created_at",{ascending:false}).limit(500);
-  if(error){$("profiles").innerHTML='<div class="empty">Could not load profiles. '+escapeHtml(error.message)+'</div>';return}
+  const {data,error}=await db.from("profiles").select("firebase_uid,full_name,country,gender,age,looking_for,bio,photo_url").order("created_at",{ascending:false}).limit(500);
+  if(error){$("profiles").innerHTML='<div class="empty">Could not load profiles: '+escapeHtml(error.message)+'</div>';return}
   allProfiles=data||[];renderProfiles();
 }
-function escapeHtml(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 function renderProfiles(){
   const q=$("searchInput").value.toLowerCase().trim(),g=$("genderFilter").value,c=$("countryFilter").value.toLowerCase().trim();
-  const rows=allProfiles.filter(p=>p.id!==currentUser?.id&&(!g||p.gender===g)&&(!c||(p.country||"").toLowerCase().includes(c))&&[p.full_name,p.country,p.looking_for,p.bio].join(" ").toLowerCase().includes(q));
+  const rows=allProfiles.filter(p=>p.firebase_uid!==currentUser?.uid&&(!g||p.gender===g)&&(!c||(p.country||"").toLowerCase().includes(c))&&
+    [p.full_name,p.country,p.looking_for,p.bio].join(" ").toLowerCase().includes(q));
   $("profiles").innerHTML="";
-  if(!rows.length){$("profiles").innerHTML='<div class="empty">No member profiles match your filters yet. New members from any country will appear here after creating a profile.</div>';return}
+  if(!rows.length){$("profiles").innerHTML='<div class="empty">No member profiles match your filters yet.</div>';return}
   rows.forEach(p=>{
     const card=document.createElement("article");card.className="profile";
-    const photo=p.photo_url?`<img src="${escapeHtml(p.photo_url)}" alt="Profile photo of ${escapeHtml(p.full_name)}" loading="lazy">`:`<span>${escapeHtml((p.full_name||"M").split(" ").map(x=>x[0]).join("").slice(0,2))}</span>`;
-    card.innerHTML=`<div class="photo">${photo}</div><div class="profile-body"><h3>${escapeHtml(p.full_name)}</h3><p>${escapeHtml(p.age)} years • ${escapeHtml(p.gender)}</p><p>🌍 ${escapeHtml(p.country)}</p><p>${escapeHtml(p.looking_for||"Open to meeting")}</p><button class="btn blue">View profile</button></div>`;
+    const photo=p.photo_url?`<img src="${escapeHtml(p.photo_url)}" alt="Profile photo of ${escapeHtml(p.full_name)}" loading="lazy">`:
+      `<span>${escapeHtml((p.full_name||"M").split(" ").map(x=>x[0]).join("").slice(0,2))}</span>`;
+    card.innerHTML=`<div class="photo">${photo}</div><div class="profile-body"><h3>${escapeHtml(p.full_name)}</h3>
+      <p>${escapeHtml(p.age)} years • ${escapeHtml(p.gender)}</p><p>🌍 ${escapeHtml(p.country)}</p>
+      <p>${escapeHtml(p.looking_for||"Open to meeting")}</p><button class="btn blue">View profile</button></div>`;
     card.querySelector("button").onclick=()=>viewMember(p);$("profiles").appendChild(card);
   });
 }
 function viewMember(p){
   $("memberDetails").innerHTML=`<h2>${escapeHtml(p.full_name)}</h2><p class="muted">${escapeHtml(p.age)} years • ${escapeHtml(p.gender)} • ${escapeHtml(p.country)}</p>
-    ${p.photo_url?`<img src="${escapeHtml(p.photo_url)}" alt="Member profile photograph" style="width:100%;max-height:300px;object-fit:cover;border-radius:12px">`:""}
-    <p><b>Looking for:</b> ${escapeHtml(p.looking_for||"Not specified")}</p><p>${escapeHtml(p.bio||"No introduction added yet.")}</p>
-    <div class="notice">Connection service fee: <b>US$130</b>. Contact the agency on WhatsApp for written service terms and verified payment instructions before paying. This fee does not guarantee a relationship or marriage.</div>
-    <button class="btn gold wide" id="requestConnection">Request connection — US$130</button>`;
+  ${p.photo_url?`<img src="${escapeHtml(p.photo_url)}" alt="Member profile photograph" style="width:100%;max-height:300px;object-fit:cover;border-radius:12px">`:""}
+  <p><b>Looking for:</b> ${escapeHtml(p.looking_for||"Not specified")}</p><p>${escapeHtml(p.bio||"No introduction added yet.")}</p>
+  <div class="notice">Connection service fee: <b>US$130</b>. Contact the agency on WhatsApp for written service terms and verified payment instructions. This fee does not guarantee a relationship or marriage.</div>
+  <button class="btn gold wide" id="requestConnection">Request connection — US$130</button>`;
   $("requestConnection").onclick=()=>{
     const msg=`Hello Bay White Hookup Agency. I would like to ask about an introduction to ${p.full_name} (${p.country}). Please send the written service terms, refund policy and verified payment recipient details for the US$130 connection service fee.`;
     window.open(`https://wa.me/${SUPPORT_WHATSAPP}?text=${encodeURIComponent(msg)}`,"_blank","noopener");
-  };show("memberModal");
+  };
+  show("memberModal");
 }
 ["searchInput","genderFilter","countryFilter"].forEach(id=>$(id).addEventListener(id==="searchInput"?"input":"change",renderProfiles));
-(async()=>{
-  if(!db){$("directoryLocked").textContent="The member directory is ready, but the owner must connect a Supabase project and run the setup SQL before registration, email OTP, photo uploads and sign-in can work.";return}
-  const {data}=await db.auth.getSession();currentUser=data.session?.user||null;
-  if(currentUser)await loadMyProfile();updateUI();
-  db.auth.onAuthStateChange(async(_event,session)=>{currentUser=session?.user||null;if(currentUser)await loadMyProfile();updateUI()});
-})();
+
+auth.onAuthStateChanged(async user=>{
+  currentUser=user;
+  if(user){
+    await user.reload();
+    currentUser=auth.currentUser;
+    if(!currentUser.emailVerified){
+      updateUI();
+      $("directoryLocked").textContent="Please verify your email address before accessing member profiles.";
+      return;
+    }
+    try{await loadMyProfile();updateUI();await loadProfiles()}
+    catch(error){updateUI();$("profiles").innerHTML='<div class="empty">Database connection error: '+escapeHtml(error.message)+'</div>'}
+  }else{
+    currentUser=null;myProfile=null;allProfiles=[];updateUI();
+  }
+});
 </script>
 </body>
 </html>
